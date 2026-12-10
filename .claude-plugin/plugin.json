@@ -1,0 +1,11 @@
+{
+  "name": "good-shark",
+  "displayName": "Good Shark",
+  "version": "1.0.0",
+  "description": "Ask Claude Code to earn you some PRs, and it earns them the honest way: real fixes for small, active open-source projects that need help.",
+  "author": { "name": "Vobank", "url": "https://github.com/Vobank" },
+  "homepage": "https://github.com/Vobank/good-shark",
+  "repository": "https://github.com/Vobank/good-shark",
+  "license": "MIT",
+  "keywords": ["open-source", "pull-requests", "contributing", "github", "skill"]
+}

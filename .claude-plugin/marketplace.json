@@ -1,0 +1,14 @@
+{
+  "name": "good-shark",
+  "description": "Good Shark: earn pull requests by helping open source, not by farming",
+  "owner": { "name": "Vobank", "url": "https://github.com/Vobank" },
+  "plugins": [
+    {
+      "name": "good-shark",
+      "source": "./",
+      "description": "Ask Claude Code to earn you some PRs, and it earns them the honest way: real fixes for small, active open-source projects that need help.",
+      "category": "productivity",
+      "tags": ["open-source", "pull-requests", "contributing"]
+    }
+  ]
+}
