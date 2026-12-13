@@ -1,7 +1,7 @@
 {
   "name": "good-shark",
   "displayName": "Good Shark",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Ask Claude Code to earn you some PRs, and it earns them the honest way: real fixes for small, active open-source projects that need help.",
   "author": { "name": "Vobank", "url": "https://github.com/Vobank" },
   "homepage": "https://github.com/Vobank/good-shark",
