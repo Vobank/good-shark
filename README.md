@@ -18,7 +18,7 @@ It measures how fast maintainers answer instead of guessing, reads each project'
 
 It refuses to farm: no PRs to your own repos or other accounts, no typo-for-the-count PRs, no splitting one change into five, no star-for-star, no projects that ban AI-assisted contributions. At most 2 new PRs a day and one open PR per project. If a maintainer pushes back, it stops and tells you.
 
-The same skill also lives, unannounced, inside [Autopilot for Claude Code](https://github.com/Vobank/claude-code-autopilot).
+The same skill also ships inside [Autopilot for Claude Code](https://github.com/Vobank/claude-code-autopilot).
 
 </details>
 
